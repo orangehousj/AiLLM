@@ -1,0 +1,30 @@
+# 模型文件
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+
+# 数据集目录
+data/
+datasets/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+venv/
+.env/
+.conda/
+
+# 其他大文件或临时文件
+*.log
+*.tmp
+*.bak
+.DS_Store
+dataset/
+model_weights/
+dataset/
